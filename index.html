@@ -1,0 +1,1029 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Consilio Planning provides practical land-use planning, development approvals, and municipal advisory services in Rockland and Eastern Ontario."
+    />
+    <meta name="theme-color" content="#f6f5f0" />
+    <link rel="canonical" href="https://consilio.jopism.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Consilio Planning | Clear direction for complex places" />
+    <meta
+      property="og:description"
+      content="Practical land-use planning, development approvals, and municipal advisory services in Rockland and Eastern Ontario."
+    />
+    <meta property="og:url" content="https://consilio.jopism.com/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <title>Consilio Planning | Clear direction for complex places</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #1d2b27;
+        --muted: #59645d;
+        --paper: #f6f5f0;
+        --white: #fffefa;
+        --line: #dedfd6;
+        --green: #2f5145;
+        --green-dark: #213b33;
+        --lime: #d7e3b5;
+        --rust: #bd6847;
+        --serif: Georgia, "Times New Roman", serif;
+        --sans: "Segoe UI", Arial, sans-serif;
+        font-family: var(--sans);
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 5rem;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-size: 16px;
+        line-height: 1.65;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      a:focus-visible,
+      button:focus-visible {
+        outline: 3px solid var(--rust);
+        outline-offset: 4px;
+      }
+
+      .wrap {
+        width: min(1120px, calc(100% - 48px));
+        margin-inline: auto;
+      }
+
+      .eyebrow {
+        margin: 0 0 18px;
+        color: var(--green);
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.15em;
+        line-height: 1.4;
+        text-transform: uppercase;
+      }
+
+      .site-header {
+        position: sticky;
+        z-index: 5;
+        top: 0;
+        border-bottom: 1px solid rgb(29 43 39 / 10%);
+        background: rgb(246 245 240 / 94%);
+        backdrop-filter: blur(14px);
+      }
+
+      .header-inner {
+        display: flex;
+        min-height: 76px;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+
+      .wordmark {
+        display: inline-flex;
+        align-items: center;
+        gap: 11px;
+        text-decoration: none;
+      }
+
+      .mark {
+        display: grid;
+        width: 35px;
+        height: 35px;
+        place-items: center;
+        border: 1px solid var(--green);
+        border-radius: 50%;
+        color: var(--green);
+        font-family: var(--serif);
+        font-size: 1.2rem;
+        font-style: italic;
+      }
+
+      .wordmark-text {
+        font-size: 0.88rem;
+        font-weight: 750;
+        letter-spacing: 0.07em;
+        line-height: 1.15;
+        text-transform: uppercase;
+      }
+
+      .wordmark-text span {
+        display: block;
+        margin-top: 4px;
+        color: var(--muted);
+        font-size: 0.65rem;
+        font-weight: 500;
+        letter-spacing: 0.2em;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: clamp(18px, 3vw, 36px);
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        font-size: 0.85rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition: color 160ms ease;
+      }
+
+      .nav-links a:hover {
+        color: var(--green);
+      }
+
+      .nav-links .nav-cta {
+        padding: 10px 16px;
+        border: 1px solid var(--green);
+        border-radius: 3px;
+        color: var(--green);
+      }
+
+      .nav-links .nav-cta:hover {
+        background: var(--green);
+        color: var(--white);
+      }
+
+      .menu-toggle {
+        display: none;
+        border: 1px solid var(--line);
+        border-radius: 3px;
+        background: transparent;
+        color: var(--ink);
+        cursor: pointer;
+        font: inherit;
+        font-size: 0.85rem;
+        padding: 8px 11px;
+      }
+
+      .hero {
+        position: relative;
+        overflow: hidden;
+        padding: clamp(82px, 12vw, 150px) 0 106px;
+        background: var(--green-dark);
+        color: var(--white);
+      }
+
+      .hero::after {
+        position: absolute;
+        right: max(-8vw, -100px);
+        bottom: -240px;
+        width: min(62vw, 760px);
+        aspect-ratio: 1;
+        border: 1px solid rgb(215 227 181 / 24%);
+        border-radius: 50%;
+        box-shadow:
+          0 0 0 42px rgb(215 227 181 / 5%),
+          0 0 0 84px rgb(215 227 181 / 5%),
+          0 0 0 126px rgb(215 227 181 / 5%);
+        content: "";
+        pointer-events: none;
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 1;
+        max-width: 760px;
+      }
+
+      .hero .eyebrow {
+        color: var(--lime);
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1,
+      .section-heading {
+        font-family: var(--serif);
+        font-weight: 400;
+        letter-spacing: -0.035em;
+      }
+
+      h1 {
+        max-width: 760px;
+        margin-bottom: 23px;
+        font-size: clamp(3rem, 7.3vw, 6.4rem);
+        line-height: 0.99;
+      }
+
+      .hero-copy {
+        max-width: 600px;
+        margin-bottom: 32px;
+        color: rgb(255 254 250 / 77%);
+        font-size: clamp(1rem, 1.5vw, 1.15rem);
+      }
+
+      .button-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .button {
+        display: inline-flex;
+        min-height: 48px;
+        align-items: center;
+        justify-content: center;
+        padding: 11px 20px;
+        border: 1px solid transparent;
+        border-radius: 3px;
+        font-size: 0.86rem;
+        font-weight: 700;
+        text-decoration: none;
+        transition:
+          background 160ms ease,
+          border-color 160ms ease,
+          color 160ms ease;
+      }
+
+      .button-primary {
+        background: var(--lime);
+        color: var(--green-dark);
+      }
+
+      .button-primary:hover {
+        background: #e5edcf;
+      }
+
+      .button-quiet {
+        border-color: rgb(255 254 250 / 34%);
+        color: var(--white);
+      }
+
+      .button-quiet:hover {
+        border-color: var(--white);
+        background: rgb(255 254 250 / 8%);
+      }
+
+      .hero-note {
+        margin: 52px 0 0;
+        color: rgb(255 254 250 / 57%);
+        font-size: 0.76rem;
+        letter-spacing: 0.05em;
+      }
+
+      .intro {
+        display: grid;
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+        gap: 9vw;
+        padding-block: clamp(76px, 10vw, 126px);
+      }
+
+      .section-heading {
+        margin-bottom: 18px;
+        font-size: clamp(2.2rem, 4vw, 3.5rem);
+        line-height: 1.08;
+      }
+
+      .intro-copy {
+        max-width: 650px;
+        color: var(--muted);
+        font-size: 1.04rem;
+      }
+
+      .intro-copy p:last-child {
+        margin-bottom: 0;
+      }
+
+      .services-section {
+        padding-block: clamp(76px, 10vw, 120px);
+        background: #eceee6;
+      }
+
+      .section-top {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 36px;
+        margin-bottom: 42px;
+      }
+
+      .section-top > div:first-child {
+        max-width: 600px;
+      }
+
+      .section-lead {
+        max-width: 400px;
+        margin-bottom: 7px;
+        color: var(--muted);
+      }
+
+      .service-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        border-top: 1px solid #cfd3c8;
+        border-left: 1px solid #cfd3c8;
+      }
+
+      .service-card {
+        min-height: 245px;
+        padding: clamp(22px, 3vw, 34px);
+        border-right: 1px solid #cfd3c8;
+        border-bottom: 1px solid #cfd3c8;
+      }
+
+      .service-number {
+        display: inline-block;
+        margin-bottom: 28px;
+        color: var(--rust);
+        font-family: var(--serif);
+        font-size: 1.15rem;
+        font-style: italic;
+      }
+
+      .service-card h3 {
+        max-width: 260px;
+        margin-bottom: 11px;
+        font-family: var(--serif);
+        font-size: 1.4rem;
+        font-weight: 400;
+        line-height: 1.2;
+      }
+
+      .service-card p {
+        max-width: 310px;
+        margin-bottom: 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+        line-height: 1.65;
+      }
+
+      .audiences {
+        padding-block: clamp(78px, 10vw, 126px);
+      }
+
+      .audience-heading {
+        max-width: 650px;
+        margin-bottom: 45px;
+      }
+
+      .audience-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .audience-card {
+        min-height: 275px;
+        padding: clamp(26px, 4vw, 48px);
+        background: var(--white);
+      }
+
+      .audience-card:nth-child(2) {
+        background: var(--green);
+        color: var(--white);
+      }
+
+      .audience-card .eyebrow {
+        color: var(--rust);
+      }
+
+      .audience-card:nth-child(2) .eyebrow {
+        color: var(--lime);
+      }
+
+      .audience-card h3 {
+        max-width: 410px;
+        margin-bottom: 15px;
+        font-family: var(--serif);
+        font-size: clamp(1.7rem, 3vw, 2.4rem);
+        font-weight: 400;
+        line-height: 1.12;
+      }
+
+      .audience-card p {
+        max-width: 450px;
+        margin-bottom: 0;
+        color: var(--muted);
+      }
+
+      .audience-card:nth-child(2) p {
+        color: rgb(255 254 250 / 76%);
+      }
+
+      .experience {
+        padding-block: clamp(72px, 9vw, 110px);
+        background: #e7e8df;
+      }
+
+      .experience-inner {
+        display: grid;
+        grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+        align-items: center;
+        gap: 10vw;
+      }
+
+      .owner-profile {
+        max-width: 350px;
+      }
+
+      .owner-photo {
+        display: block;
+        width: min(100%, 270px);
+        height: auto;
+        aspect-ratio: 1;
+        margin-bottom: 25px;
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: center;
+      }
+
+      .owner-profile h3 {
+        margin-bottom: 4px;
+        color: var(--ink);
+        font-family: var(--serif);
+        font-size: clamp(1.8rem, 3vw, 2.3rem);
+        font-weight: 400;
+        line-height: 1.15;
+      }
+
+      .owner-title {
+        margin-bottom: 16px;
+        color: var(--green);
+        font-size: 0.83rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+      }
+
+      .owner-bio {
+        margin-bottom: 20px;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .owner-experience {
+        padding-left: 16px;
+        border-left: 2px solid var(--rust);
+        color: var(--muted);
+        font-size: 0.8rem;
+        line-height: 1.45;
+      }
+
+      .owner-experience strong {
+        display: block;
+        color: var(--green);
+        font-family: var(--serif);
+        font-size: 2.3rem;
+        font-weight: 400;
+        letter-spacing: -0.05em;
+      }
+
+      .experience-copy {
+        max-width: 630px;
+        color: var(--muted);
+      }
+
+      .experience-copy .section-heading {
+        color: var(--ink);
+      }
+
+      .career-history {
+        margin-top: 30px;
+        border-top: 1px solid #cfd3c8;
+      }
+
+      .career-role {
+        padding: 21px 0;
+        border-bottom: 1px solid #cfd3c8;
+      }
+
+      .career-role h3 {
+        margin-bottom: 4px;
+        color: var(--ink);
+        font-family: var(--serif);
+        font-size: 1.25rem;
+        font-weight: 400;
+        line-height: 1.3;
+      }
+
+      .career-role p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+
+      .career-role .career-dates {
+        margin-bottom: 7px;
+        color: var(--green);
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+      }
+
+      .contact {
+        padding-block: clamp(82px, 11vw, 138px);
+        background: var(--green-dark);
+        color: var(--white);
+      }
+
+      .contact-inner {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(240px, 0.6fr);
+        align-items: end;
+        gap: 60px;
+      }
+
+      .contact .eyebrow {
+        color: var(--lime);
+      }
+
+      .contact h2 {
+        max-width: 650px;
+        margin-bottom: 20px;
+        font-family: var(--serif);
+        font-size: clamp(2.7rem, 5.4vw, 5rem);
+        font-weight: 400;
+        letter-spacing: -0.04em;
+        line-height: 1.02;
+      }
+
+      .contact-copy {
+        max-width: 570px;
+        margin-bottom: 0;
+        color: rgb(255 254 250 / 73%);
+      }
+
+      .contact-aside {
+        padding: 22px 0 4px 24px;
+        border-left: 1px solid rgb(255 254 250 / 28%);
+        color: rgb(255 254 250 / 75%);
+        font-size: 0.9rem;
+      }
+
+      .contact-aside strong {
+        display: block;
+        margin-bottom: 7px;
+        color: var(--white);
+        font-size: 0.76rem;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+      }
+
+      .linkedin-link {
+        display: inline-block;
+        margin-top: 16px;
+        color: var(--lime);
+        font-weight: 700;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 4px;
+      }
+
+      .linkedin-link:hover {
+        color: var(--white);
+      }
+
+      .site-footer {
+        padding-block: 22px;
+        background: #182b25;
+        color: rgb(255 254 250 / 63%);
+        font-size: 0.78rem;
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px 24px;
+      }
+
+      .site-footer p {
+        margin: 0;
+      }
+
+      @media (max-width: 760px) {
+        .wrap {
+          width: min(100% - 36px, 600px);
+        }
+
+        .header-inner {
+          min-height: 68px;
+        }
+
+        .menu-toggle {
+          display: inline-flex;
+        }
+
+        .nav-links {
+          position: absolute;
+          top: calc(100% + 1px);
+          right: 0;
+          left: 0;
+          display: none;
+          align-items: stretch;
+          padding: 12px 18px 20px;
+          border-bottom: 1px solid var(--line);
+          background: var(--paper);
+        }
+
+        .nav-links.is-open {
+          display: flex;
+          flex-direction: column;
+          gap: 0;
+        }
+
+        .nav-links a {
+          padding: 12px 0;
+        }
+
+        .nav-links .nav-cta {
+          margin-top: 8px;
+          padding: 10px 14px;
+          text-align: center;
+        }
+
+        .hero {
+          padding-block: 84px 76px;
+        }
+
+        .hero::after {
+          right: -52vw;
+          bottom: -200px;
+          width: 90vw;
+        }
+
+        .hero-note {
+          margin-top: 38px;
+        }
+
+        .intro,
+        .experience-inner,
+        .contact-inner {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+
+        .intro {
+          padding-block: 72px;
+        }
+
+        .section-top {
+          display: block;
+          margin-bottom: 30px;
+        }
+
+        .section-lead {
+          margin-top: 12px;
+        }
+
+        .service-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .service-card {
+          min-height: 250px;
+          padding: 22px;
+        }
+
+        .service-number {
+          margin-bottom: 18px;
+        }
+
+        .audience-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .audience-card {
+          min-height: 230px;
+        }
+
+        .experience-inner {
+          gap: 25px;
+        }
+
+        .owner-profile {
+          max-width: 500px;
+        }
+
+        .owner-photo {
+          width: 190px;
+        }
+
+        .contact-inner {
+          gap: 36px;
+        }
+
+        .contact-aside {
+          max-width: 310px;
+        }
+      }
+
+      @media (max-width: 460px) {
+        .service-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .service-card {
+          min-height: auto;
+        }
+
+        .service-number {
+          margin-bottom: 15px;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="wordmark" href="#top" aria-label="Consilio Planning home">
+          <span class="mark" aria-hidden="true">C</span>
+          <span class="wordmark-text">Consilio<span>Planning</span></span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          Menu
+        </button>
+        <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
+          <a href="#services">Services</a>
+          <a href="#clients">Who we serve</a>
+          <a href="#experience">Experience</a>
+          <a class="nav-cta" href="#contact">Start a conversation</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="wrap hero-content">
+          <p class="eyebrow">Planning insight. Practical progress.</p>
+          <h1>Clear direction for complex places.</h1>
+          <p class="hero-copy">
+            Consilio Planning helps municipalities, developers, and landowners
+            navigate land-use planning and approvals with confidence.
+          </p>
+          <div class="button-row">
+            <a class="button button-primary" href="#contact">Discuss your project</a>
+            <a class="button button-quiet" href="#services">Explore services</a>
+          </div>
+          <p class="hero-note">Rockland, Ontario &nbsp;·&nbsp; Serving Eastern Ontario</p>
+        </div>
+      </section>
+
+      <section class="wrap intro" aria-labelledby="intro-heading">
+        <div>
+          <p class="eyebrow">A thoughtful path forward</p>
+          <h2 class="section-heading" id="intro-heading">
+            Good planning makes room for better decisions.
+          </h2>
+        </div>
+        <div class="intro-copy">
+          <p>
+            Development moves through many layers of policy, people, and process.
+            Consilio Planning brings those pieces into focus—translating planning
+            requirements into clear next steps and workable strategies.
+          </p>
+          <p>
+            With experience across municipal leadership and private-sector
+            advisory work, we help clients see the whole picture and move projects
+            forward thoughtfully.
+          </p>
+        </div>
+      </section>
+
+      <section class="services-section" id="services" aria-labelledby="services-heading">
+        <div class="wrap">
+          <div class="section-top">
+            <div>
+              <p class="eyebrow">How we help</p>
+              <h2 class="section-heading" id="services-heading">Planning, from first question to next step.</h2>
+            </div>
+            <p class="section-lead">
+              Clear advice and steady coordination for the decisions that shape
+              communities and development.
+            </p>
+          </div>
+          <div class="service-grid">
+            <article class="service-card">
+              <span class="service-number">01</span>
+              <h3>Project planning &amp; management</h3>
+              <p>
+                Land-use plans, zoning frameworks, and development strategies
+                grounded in policy and community objectives.
+              </p>
+            </article>
+            <article class="service-card">
+              <span class="service-number">02</span>
+              <h3>Planning rationale &amp; recommendations</h3>
+              <p>
+                Policy and regulatory analysis that connects requirements with
+                practical, well-supported recommendations.
+              </p>
+            </article>
+            <article class="service-card">
+              <span class="service-number">03</span>
+              <h3>Community engagement</h3>
+              <p>
+                Public consultations, workshops, and stakeholder conversations
+                designed to bring useful perspectives into the process.
+              </p>
+            </article>
+            <article class="service-card">
+              <span class="service-number">04</span>
+              <h3>Development approvals</h3>
+              <p>
+                Approval pathway guidance, application preparation, and
+                coordination with the right authorities.
+              </p>
+            </article>
+            <article class="service-card">
+              <span class="service-number">05</span>
+              <h3>Urban design &amp; infrastructure</h3>
+              <p>
+                Advice on public spaces, transportation, utilities, and the
+                infrastructure that supports livable places.
+              </p>
+            </article>
+            <article class="service-card">
+              <span class="service-number">06</span>
+              <h3>Site plans &amp; subdivisions</h3>
+              <p>
+                Hands-on project coordination for site plan applications and
+                plans of subdivision.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap audiences" id="clients" aria-labelledby="clients-heading">
+        <div class="audience-heading">
+          <p class="eyebrow">Who we serve</p>
+          <h2 class="section-heading" id="clients-heading">
+            One planning partner. A wider view of the process.
+          </h2>
+        </div>
+        <div class="audience-grid">
+          <article class="audience-card">
+            <p class="eyebrow">Public sector</p>
+            <h3>For municipalities and public agencies</h3>
+            <p>
+              Support for policy alignment, strategic planning, zoning, and
+              meaningful public engagement—grounded in how municipal processes
+              work in practice.
+            </p>
+          </article>
+          <article class="audience-card">
+            <p class="eyebrow">Private sector</p>
+            <h3>For developers and landowners</h3>
+            <p>
+              Clear guidance through planning requirements, development
+              applications, and coordination—so you can make informed decisions
+              at each stage.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience" id="experience" aria-labelledby="experience-heading">
+        <div class="wrap experience-inner">
+          <div class="owner-profile">
+            <img
+              class="owner-photo"
+              src="assets/dominique-tremblay.png"
+              alt="Portrait of Dominique Tremblay"
+              width="612"
+              height="612"
+              loading="lazy"
+            />
+            <h3>Dominique Tremblay</h3>
+            <p class="owner-title">Owner, Consilio Planning</p>
+            <p class="owner-bio">
+              After 19 years leading planning, building, and economic development
+              for the Township of Russell, Dominique launched Consilio Planning
+              to help public- and private-sector clients navigate land-use
+              planning, community engagement, and development approvals.
+            </p>
+            <div class="owner-experience">
+              <strong>19+</strong>
+              years of municipal leadership
+            </div>
+          </div>
+          <div class="experience-copy">
+            <p class="eyebrow">Experience across public and private practice</p>
+            <h2 class="section-heading" id="experience-heading">
+              Insight shaped inside the process.
+            </h2>
+            <p>
+              From leading municipal planning, building, and economic development
+              to advising clients through Consilio Planning, this experience
+              brings an informed perspective on how plans are reviewed, decisions
+              are made, and proposals move forward.
+            </p>
+            <div class="career-history" aria-label="Professional experience">
+              <article class="career-role">
+                <p class="career-dates">AUGUST 2024 — PRESENT</p>
+                <h3>Business Owner · Consilio Planning</h3>
+                <p>
+                  Strategic planning guidance for public- and private-sector
+                  clients, including land-use planning, development strategy,
+                  community engagement, and approvals.
+                </p>
+              </article>
+              <article class="career-role">
+                <p class="career-dates">APRIL 2005 — APRIL 2024</p>
+                <h3>Director of Planning, Building and Economic Development</h3>
+                <p>Township of Russell · Embrun, Ontario</p>
+                <p>
+                  Led land-use planning and development, zoning regulations, and
+                  building-code work to support sustainable and efficient growth.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-heading">
+        <div class="wrap contact-inner">
+          <div>
+            <p class="eyebrow">Start a conversation</p>
+            <h2 id="contact-heading">Let’s find a clear path forward.</h2>
+            <p class="contact-copy">
+              Have a planning question or a project taking shape? Get in touch to
+              discuss what you need and where to begin.
+            </p>
+          </div>
+          <aside class="contact-aside">
+            <strong>Based in Rockland, Ontario</strong>
+            Serving municipalities, agencies, developers, and landowners across
+            Eastern Ontario.
+            <a
+              class="linkedin-link"
+              href="https://www.linkedin.com/in/dominique-tremblay-607210306/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Connect on LinkedIn
+            </a>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© <span id="current-year"></span> Consilio Planning. All rights reserved.</p>
+        <p>Rockland, Ontario, Canada</p>
+      </div>
+    </footer>
+
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navigation = document.querySelector("#primary-navigation");
+
+      menuToggle.addEventListener("click", () => {
+        const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+        menuToggle.setAttribute("aria-expanded", String(!isExpanded));
+        navigation.classList.toggle("is-open", !isExpanded);
+      });
+
+      navigation.addEventListener("click", (event) => {
+        if (event.target instanceof HTMLAnchorElement) {
+          menuToggle.setAttribute("aria-expanded", "false");
+          navigation.classList.remove("is-open");
+        }
+      });
+
+      document.querySelector("#current-year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
