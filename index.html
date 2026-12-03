@@ -590,6 +590,24 @@
         margin: 0;
       }
 
+      .built-by {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        text-decoration: none;
+      }
+
+      .built-by img {
+        display: block;
+        width: 142px;
+        height: auto;
+        max-height: 46px;
+      }
+
+      .footer-location {
+        align-self: center;
+      }
+
       @media (max-width: 760px) {
         .wrap {
           width: min(100% - 36px, 600px);
@@ -985,7 +1003,22 @@
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <p>© <span id="current-year"></span> Consilio Planning. All rights reserved.</p>
-        <p>Rockland, Ontario, Canada</p>
+        <a
+          class="built-by"
+          href="https://digital.jopism.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Built by Jopism Digital Solutions"
+        >
+          <span>Built by Jopism Digital Solutions</span>
+          <img
+            src="assets/jopism-digital-logo.svg"
+            alt=""
+            width="440"
+            height="140"
+          />
+        </a>
+        <p class="footer-location">Rockland, Ontario, Canada</p>
       </div>
     </footer>
 
