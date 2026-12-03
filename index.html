@@ -100,38 +100,13 @@
       .wordmark {
         display: inline-flex;
         align-items: center;
-        gap: 11px;
         text-decoration: none;
       }
 
-      .mark {
-        display: grid;
-        width: 35px;
-        height: 35px;
-        place-items: center;
-        border: 1px solid var(--aqua-ink);
-        border-radius: 50%;
-        color: var(--aqua-ink);
-        font-family: var(--serif);
-        font-size: 1.2rem;
-        font-style: italic;
-      }
-
-      .wordmark-text {
-        font-size: 0.88rem;
-        font-weight: 750;
-        letter-spacing: 0.07em;
-        line-height: 1.15;
-        text-transform: uppercase;
-      }
-
-      .wordmark-text span {
+      .wordmark-logo {
         display: block;
-        margin-top: 4px;
-        color: var(--muted);
-        font-size: 0.65rem;
-        font-weight: 500;
-        letter-spacing: 0.2em;
+        width: 180px;
+        height: auto;
       }
 
       .nav-links {
@@ -733,6 +708,10 @@
       }
 
       @media (max-width: 460px) {
+        .wordmark-logo {
+          width: 145px;
+        }
+
         .service-grid {
           grid-template-columns: 1fr;
         }
@@ -760,8 +739,13 @@
     <header class="site-header">
       <div class="wrap header-inner">
         <a class="wordmark" href="#top" aria-label="Consilio Planning home">
-          <span class="mark" aria-hidden="true">C</span>
-          <span class="wordmark-text">Consilio<span>Planning</span></span>
+          <img
+            class="wordmark-logo"
+            src="assets/consilio-logo-horizontal.svg"
+            alt="Consilio Planning"
+            width="250"
+            height="80"
+          />
         </a>
         <button
           class="menu-toggle"
