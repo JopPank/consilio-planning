@@ -7,7 +7,7 @@
       name="description"
       content="Consilio Planning provides practical land-use planning, development approvals, and municipal advisory services in Rockland and Eastern Ontario."
     />
-    <meta name="theme-color" content="#f6f5f0" />
+    <meta name="theme-color" content="#85ced1" />
     <link rel="canonical" href="https://consilio.jopism.com/" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Consilio Planning | Clear direction for complex places" />
@@ -26,9 +26,8 @@
         --paper: #f6f5f0;
         --white: #fffefa;
         --line: #dedfd6;
-        --green: #2f5145;
-        --green-dark: #213b33;
-        --lime: #d7e3b5;
+        --aqua-splash: #85ced1;
+        --aqua-ink: #286b6e;
         --rust: #bd6847;
         --serif: Georgia, "Times New Roman", serif;
         --sans: "Segoe UI", Arial, sans-serif;
@@ -73,7 +72,7 @@
 
       .eyebrow {
         margin: 0 0 18px;
-        color: var(--green);
+        color: var(--aqua-ink);
         font-size: 0.75rem;
         font-weight: 700;
         letter-spacing: 0.15em;
@@ -110,9 +109,9 @@
         width: 35px;
         height: 35px;
         place-items: center;
-        border: 1px solid var(--green);
+        border: 1px solid var(--aqua-ink);
         border-radius: 50%;
-        color: var(--green);
+        color: var(--aqua-ink);
         font-family: var(--serif);
         font-size: 1.2rem;
         font-style: italic;
@@ -150,18 +149,18 @@
       }
 
       .nav-links a:hover {
-        color: var(--green);
+        color: var(--aqua-ink);
       }
 
       .nav-links .nav-cta {
         padding: 10px 16px;
-        border: 1px solid var(--green);
+        border: 1px solid var(--aqua-ink);
         border-radius: 3px;
-        color: var(--green);
+        color: var(--aqua-ink);
       }
 
       .nav-links .nav-cta:hover {
-        background: var(--green);
+        background: var(--aqua-ink);
         color: var(--white);
       }
 
@@ -181,8 +180,8 @@
         position: relative;
         overflow: hidden;
         padding: clamp(82px, 12vw, 150px) 0 106px;
-        background: var(--green-dark);
-        color: var(--white);
+        background: var(--aqua-splash);
+        color: var(--ink);
       }
 
       .hero::after {
@@ -191,12 +190,12 @@
         bottom: -240px;
         width: min(62vw, 760px);
         aspect-ratio: 1;
-        border: 1px solid rgb(215 227 181 / 24%);
+        border: 1px solid rgb(29 43 39 / 24%);
         border-radius: 50%;
         box-shadow:
-          0 0 0 42px rgb(215 227 181 / 5%),
-          0 0 0 84px rgb(215 227 181 / 5%),
-          0 0 0 126px rgb(215 227 181 / 5%);
+          0 0 0 42px rgb(29 43 39 / 5%),
+          0 0 0 84px rgb(29 43 39 / 5%),
+          0 0 0 126px rgb(29 43 39 / 5%);
         content: "";
         pointer-events: none;
       }
@@ -208,7 +207,7 @@
       }
 
       .hero .eyebrow {
-        color: var(--lime);
+        color: var(--ink);
       }
 
       h1,
@@ -235,7 +234,7 @@
       .hero-copy {
         max-width: 600px;
         margin-bottom: 32px;
-        color: rgb(255 254 250 / 77%);
+        color: rgb(29 43 39 / 82%);
         font-size: clamp(1rem, 1.5vw, 1.15rem);
       }
 
@@ -263,27 +262,27 @@
       }
 
       .button-primary {
-        background: var(--lime);
-        color: var(--green-dark);
-      }
-
-      .button-primary:hover {
-        background: #e5edcf;
-      }
-
-      .button-quiet {
-        border-color: rgb(255 254 250 / 34%);
+        background: var(--ink);
         color: var(--white);
       }
 
+      .button-primary:hover {
+        background: var(--aqua-ink);
+      }
+
+      .button-quiet {
+        border-color: rgb(29 43 39 / 34%);
+        color: var(--ink);
+      }
+
       .button-quiet:hover {
-        border-color: var(--white);
-        background: rgb(255 254 250 / 8%);
+        border-color: var(--ink);
+        background: rgb(29 43 39 / 8%);
       }
 
       .hero-note {
         margin: 52px 0 0;
-        color: rgb(255 254 250 / 57%);
+        color: rgb(29 43 39 / 70%);
         font-size: 0.76rem;
         letter-spacing: 0.05em;
       }
@@ -396,8 +395,8 @@
       }
 
       .audience-card:nth-child(2) {
-        background: var(--green);
-        color: var(--white);
+        background: var(--aqua-splash);
+        color: var(--ink);
       }
 
       .audience-card .eyebrow {
@@ -405,7 +404,7 @@
       }
 
       .audience-card:nth-child(2) .eyebrow {
-        color: var(--lime);
+        color: var(--ink);
       }
 
       .audience-card h3 {
@@ -424,7 +423,7 @@
       }
 
       .audience-card:nth-child(2) p {
-        color: rgb(255 254 250 / 76%);
+        color: var(--ink);
       }
 
       .experience {
@@ -465,7 +464,7 @@
 
       .owner-title {
         margin-bottom: 16px;
-        color: var(--green);
+        color: var(--aqua-ink);
         font-size: 0.83rem;
         font-weight: 700;
         letter-spacing: 0.04em;
@@ -487,7 +486,7 @@
 
       .owner-experience strong {
         display: block;
-        color: var(--green);
+        color: var(--aqua-ink);
         font-family: var(--serif);
         font-size: 2.3rem;
         font-weight: 400;
@@ -530,7 +529,7 @@
 
       .career-role .career-dates {
         margin-bottom: 7px;
-        color: var(--green);
+        color: var(--aqua-ink);
         font-size: 0.78rem;
         font-weight: 700;
         letter-spacing: 0.04em;
@@ -538,8 +537,8 @@
 
       .contact {
         padding-block: clamp(82px, 11vw, 138px);
-        background: var(--green-dark);
-        color: var(--white);
+        background: var(--aqua-splash);
+        color: var(--ink);
       }
 
       .contact-inner {
@@ -550,7 +549,7 @@
       }
 
       .contact .eyebrow {
-        color: var(--lime);
+        color: var(--ink);
       }
 
       .contact h2 {
@@ -566,20 +565,20 @@
       .contact-copy {
         max-width: 570px;
         margin-bottom: 0;
-        color: rgb(255 254 250 / 73%);
+        color: rgb(29 43 39 / 82%);
       }
 
       .contact-aside {
         padding: 22px 0 4px 24px;
-        border-left: 1px solid rgb(255 254 250 / 28%);
-        color: rgb(255 254 250 / 75%);
+        border-left: 1px solid rgb(29 43 39 / 28%);
+        color: var(--ink);
         font-size: 0.9rem;
       }
 
       .contact-aside strong {
         display: block;
         margin-bottom: 7px;
-        color: var(--white);
+        color: var(--ink);
         font-size: 0.76rem;
         letter-spacing: 0.13em;
         text-transform: uppercase;
@@ -588,20 +587,20 @@
       .linkedin-link {
         display: inline-block;
         margin-top: 16px;
-        color: var(--lime);
+        color: var(--ink);
         font-weight: 700;
         text-decoration-thickness: 1px;
         text-underline-offset: 4px;
       }
 
       .linkedin-link:hover {
-        color: var(--white);
+        color: var(--aqua-ink);
       }
 
       .site-footer {
         padding-block: 22px;
-        background: #182b25;
-        color: rgb(255 254 250 / 63%);
+        background: #d7eff0;
+        color: var(--ink);
         font-size: 0.78rem;
       }
 
